@@ -137,12 +137,11 @@
             <!-- Loyiha muallifi nomi ko'zga ko'rinadigan joyda -->
             <div class="author-glow px-3.5 py-1 rounded-full bg-navy-800/90 flex items-center gap-2 shadow-lg">
                 <i data-lucide="cpu" class="w-4 h-4 text-gold-400"></i>
-                <span class="text-slate-300">Platforma yaratuvchisi:</span>
                 <span class="font-bold text-transparent bg-clip-text bg-gradient-to-r from-gold-400 via-amber-200 to-cyan-300">
-                    Odiljonov Asadbek Akmaljon o‘g‘li
+                    TDTU • RQvaT kafedrasi
                 </span>
                 <span class="hidden lg:inline text-[11px] px-2 py-0.5 rounded-full bg-cyan-500/15 text-cyan-300 border border-cyan-500/30">
-                    2-kurs magistrant
+                    Ilmiy portal
                 </span>
             </div>
         </div>
@@ -218,16 +217,16 @@
                         <strong class="text-white">Toshkent davlat transport universiteti</strong>, <span class="text-cyan-300 font-medium">“Radioelektron qurilmalar va tizimlar”</span> kafedrasining 3- va 4-kurs bakalavr (o‘zbek guruhlari) talabalari o‘rtasida Konstitutsiyamizning 34 yilligiga bag‘ishlangan nufuzli ilmiy-ijodiy tanlov.
                     </p>
 
-                    <!-- Mualliflik kartochkasi Hero ichida ham alohida ajratilgan -->
+                    <!-- Kafedra status kartochkasi -->
                     <div class="glass-card rounded-2xl p-4 flex flex-col sm:flex-row items-center justify-between gap-4 border-l-4 border-l-gold-400 max-w-2xl mx-auto lg:mx-0">
                         <div class="flex items-center gap-3.5">
                             <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-gold-400 to-amber-600 text-navy-950 font-extrabold flex items-center justify-center text-lg shadow-md shrink-0">
-                                OA
+                                <i data-lucide="radio" class="w-6 h-6"></i>
                             </div>
                             <div class="text-left">
-                                <div class="text-[11px] uppercase tracking-wider text-gold-400 font-bold">Tanlov tashabbuskori va dastur muallifi</div>
-                                <div class="text-sm sm:text-base font-bold text-white">Odiljonov Asadbek Akmaljon o‘g‘li</div>
-                                <div class="text-xs text-slate-400">Radioelektron qurilmalar va tizimlar kafedrasi 2-kurs magistranti</div>
+                                <div class="text-[11px] uppercase tracking-wider text-gold-400 font-bold">Tashkilotchi kafedra</div>
+                                <div class="text-sm sm:text-base font-bold text-white">Radioelektron qurilmalar va tizimlar kafedrasi</div>
+                                <div class="text-xs text-slate-400">Toshkent davlat transport universiteti • 3- va 4-kurs bakalavr</div>
                             </div>
                         </div>
                         <span class="px-3 py-1 rounded-lg bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 text-xs font-mono shrink-0">
@@ -626,7 +625,7 @@
         </section>
     </main>
 
-    <!-- FOOTER (MUALLIFLIK VA UNIVERSITET) -->
+    <!-- FOOTER (UNIVERSITET VA KAFEDRA) -->
     <footer class="border-t border-cyan-500/20 bg-navy-950 py-10 px-4 sm:px-6 lg:px-8">
         <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
             <div class="text-center md:text-left space-y-1">
@@ -635,14 +634,14 @@
             </div>
 
             <div class="glass-card px-5 py-3.5 rounded-2xl border border-gold-400/30 text-center md:text-right">
-                <div class="text-[11px] uppercase tracking-wider text-slate-400">Veb-platforma muallifi va tashkilotchi</div>
-                <div class="font-extrabold text-sm sm:text-base text-gold-400">Odiljonov Asadbek Akmaljon o‘g‘li</div>
-                <div class="text-xs text-cyan-300">Radioelektron qurilmalar va tizimlar kafedrasi 2-kurs magistranti</div>
+                <div class="text-[11px] uppercase tracking-wider text-slate-400">Rasmiy ilmiy-ijodiy portal</div>
+                <div class="font-extrabold text-sm sm:text-base text-gold-400">RQvaT — KONSTITUTSIYA 34</div>
+                <div class="text-xs text-cyan-300">Toshkent davlat transport universiteti</div>
             </div>
         </div>
     </footer>
 
-    <!-- JYURI VA LOYIHA MUALLIFI (ADMIN) MODALI -->
+    <!-- JYURI (ADMIN) MODALI -->
     <div id="admin-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-md p-3 sm:p-6 overflow-y-auto">
         <div class="glass-card w-full max-w-6xl rounded-3xl border border-cyan-400/30 shadow-2xl overflow-hidden my-auto">
             <!-- Modal sarlavhasi -->
@@ -652,7 +651,7 @@
                         <i data-lucide="shield-check" class="w-5 h-5"></i>
                     </div>
                     <div>
-                        <h3 class="font-extrabold text-white text-base sm:text-lg">Jyuri va Platforma Muallifi Boshqaruv Paneli</h3>
+                        <h3 class="font-extrabold text-white text-base sm:text-lg">Jyuri boshqaruv paneli</h3>
                         <p class="text-xs text-slate-400">Yuklangan Word fayllarni ko‘rish, yuklab olish va 100 ballik tizimda baholash</p>
                     </div>
                 </div>
@@ -674,12 +673,12 @@
                 </div>
 
                 <div class="grid sm:grid-cols-2 gap-3 text-left">
-                    <button onclick="loginAsRole('Platforma muallifi: Odiljonov Asadbek (Kuzatuvchi/Admin)')" class="p-4 rounded-2xl bg-navy-950/90 hover:bg-navy-800 border border-gold-400/40 transition cursor-pointer group">
+                    <button onclick="loginAsRole('Kafedra mas’uli (Kuzatuvchi/Admin)')" class="p-4 rounded-2xl bg-navy-950/90 hover:bg-navy-800 border border-gold-400/40 transition cursor-pointer group">
                         <div class="flex items-center justify-between mb-1">
-                            <span class="text-xs font-bold text-gold-400 uppercase">Muallif dostupi</span>
+                            <span class="text-xs font-bold text-gold-400 uppercase">Mas’ul dostupi</span>
                             <i data-lucide="arrow-right" class="w-4 h-4 text-gold-400 group-hover:translate-x-1 transition"></i>
                         </div>
-                        <div class="font-bold text-white text-sm">Odiljonov Asadbek</div>
+                        <div class="font-bold text-white text-sm">Kafedra mas’uli</div>
                         <div class="text-xs text-slate-400 mt-0.5">Barcha yuklangan fayllarni ko‘rish va nazorat qilish</div>
                     </button>
 
@@ -1023,7 +1022,7 @@
             const pin = document.getElementById('admin-pin').value.trim();
             if (pin === '2026') {
                 document.getElementById('pin-error').classList.add('hidden');
-                loginAsRole('PIN orqali tasdiqlangan dostup (Jyuri / Muallif)');
+                loginAsRole('PIN orqali tasdiqlangan dostup (Jyuri)');
             } else {
                 document.getElementById('pin-error').classList.remove('hidden');
             }
